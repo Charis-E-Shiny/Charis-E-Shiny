@@ -1,9 +1,10 @@
-![logo](https://github.com/Charis-E-Shiny/Charis-E-Shiny/blob/main/github%20banner.jpg)
-<h3 align="center"> Workaholic | Creative Solver | Innovater </h3>
-<h1 align="center">Hello 👋</h1>
+<!-- ![logo](https://github.com/Charis-E-Shiny/Charis-E-Shiny/blob/main/github%20banner.jpg) -->
+
+<!-- <h3 align="center"> Workaholic | Creative Solver | Innovater </h3> -->
+<h1 align="center">Hello World!</h1>
 
 
-<img align="right" alt="coding" width="400" src="https://github.com/Charis-E-Shiny/Charis-E-Shiny/blob/main/Untitled%20design.gif">
+<!-- <img align="right" alt="coding" width="400" src="https://github.com/Charis-E-Shiny/Charis-E-Shiny/blob/main/Untitled%20design.gif"> -->
 
 
 
